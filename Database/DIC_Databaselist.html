@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en-US">
+    <head>
+        <title>www.ourDIC/IDDatabase/DatabaseList.com</title>
+        <link rel="stylesheet" href="Css/DatabaseListCSS.css"> 
+    </head>
+    <body>
+        <div id="page">
+            <div id="top">
+                <div id="menu">
+                    <script>
+                        fetch("/header.html")
+                        .then(response => response.text())
+                        .then(data => {document.getElementById("menu").innerHTML = data;})
+                        .catch((error) => console.error("Error loading Header HTML File", error));
+                    </script>
+                </div>
+            </div>
+            <div id="wrap">
+                <div id="sortdata">
+                    <form id="sortfn"> 
+                        <p><label for="sort">Sort By:</label>
+                        <select id="sort" class="nondate">
+                            <option value = "Chronological" selected>Date Registered (earliest to latest)</option>
+                            <option value = "Antichronological">Date Registered (latest to earliest)</option>
+                            <option value = "A-Z">Name (A-Z)</option>
+                            <option value = "Z-A">Name (Z-A)</option></select>
+                        <button type="submit">Sort</button></p>
+                    </form>
+                </div>
+                <div id="lists">
+                    <div id="Individual">
+                        <h1>Individuals</h1>
+                        <div id="list1"></div>
+                        <!--<li><a id="intlink" href="C23D1725_Victor_D.html">C23D1725: Victor D</a></li>
+                            <li><a id="intlink" href="XXXXXXXX_Xueli_Hua.html">:Xueli Hua</a></li>
+                            <li><a id="intlink" href="XXXXXXXX_Noah.html">:Noah</a></li>
+                            <li><a id="intlink" href="XXXXXXXX_Iris.html">:Iris</a></li>
+                            <li><a id="intlink" href="XXXXXXXX_Jaime_D.html">:Jaime D</a></li>
+                            <li><a id="intlink" href="C24L6780_Azrae.html">:C24L6780: Azrae</a></li>
+                            <li><a id="intlink" href="C24L6781_Veretix.html">C24L6781: Veretix</a></li>
+                            <li><a id="intlink" href="C24L6782_Amelia_Nespoli.html">C24L6782: Amelia Nespoli</a></li>
+                            <li><a id="intlink" href="C26J2566_Pen'Tsha.html">C26J2566: Pen'Tsha</a></li>
+                            <li><a id="intlink" href="C26J2567_Marroh.html">C26J2567: Marroh</a></li>
+                            <li><a id="intlink" href="C26J2568_Solaneen.html">C26J2568: Solaneen</a></li>
+
+                            "C23D1725": {"Name": "Victor D", "Date Joined": "4/10/2023", "Date Code": 20230410, "Species": ["Human"],
+                            "Affinity": "Absorber", "Host": "Y", "Energy Color": "Purple", "Soul Arm": "Single-edged Sword"},
+                            
+                            "C24L6780": {"Name": "Azrae", "Date Joined": "12/27/2024", "Date Code": 20241227, "Species": ["Angel"],
+                            "Affinity": "Nullifier", "Host": "N", "Energy Color": "Blue", "Soul Arm": null},
+                            
+                            "C24L6781": {"Name": "Veretix", "Date Joined": "12/27/2024", "Date Code": 20241227, "Species": ["Angel"],
+                            "Affinity": "Thrasher", "Host": "Y", "Energy Color": "Yellow-Green", "Soul Arm": "Twin Single-edged Daggers"},
+
+                            "C24L6782": {"Name": "Amelia Nespoli", "Date Joined": "12/27/2024", "Date Code": 20241227, "Species": ["Human", "Angel"],
+                            "Affinity": "Thrasher", "Host": "Y", "Energy Color": "Yellow", "Soul Arm": "Spear, Polearm"},
+                                    
+                            "C26J2566": {"Name": "Pen'Tsha", "Date Joined": null, "Date Code": null, "Species": ["Serpenteshri", "Daschiman"],
+                            "Affinity": "Regulator", "Host": "N", "Energy Color": "Purple-Red", "Soul Arm": null},
+
+                            "C26J2567": {"Name": "Marroh", "Date Joined": null, "Date Code": null, "Species": ["Carcharian", "Selachiman"],
+                            "Affinity": "Granter", "Host": "N", "Energy Color": "Blue", "Soul Arm": null},
+
+                            "C26J2568": {"Name": "Solaneen", "Date Joined": null, "Date Code": null, "Species": ["Fire Dracoveri", "Dracoveri", "Serpenteshri", "Daschiman"],
+                            "Affinity": "Hoarder", "Host": "N", "Energy Color": "Yellow-Green", "Soul Arm": null}
+                        </ul>-->
+                    </div>
+                    <div id="Group">
+                        <h1>Groups</h1>
+                        <div id="list2"></div>
+                            <!--<li><a id="intlink" href="XXXXX_Canid's_Menagerie.html">Canid's Menagerie</a></li>-->
+                    </div>
+                    <div id="Bounty">
+                        <h1>Bounties</h1>
+                        <div id="list3"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <script src="Scripts/DatabaseListSort.JS"></script>
+    </body>
+</html>
