@@ -1,0 +1,12 @@
+@import "DICSS.css";
+
+#dic-id-search {background-color:#ecc1b1; border: solid 5px #994423; 
+        font-weight:bold; font-size: 16px;
+        padding: 10px 10px 10px 20px;}
+
+#attribute {display:grid; grid-template-columns: repeat(2, minmax(20px, 1fr)); width: 800px}
+
+h1 {font-size:24px; text-align:left;}
+
+#resultsList {display:grid; grid-template-columns: repeat(5, minmax(20px, 1fr)); border: 1px solid;
+                list-style: none;}
