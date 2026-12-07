@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en-US">
+    <head>
+        <title>www.ourDIC/IDDatabase/G-303B79H.com</title>
+        <link rel="stylesheet" href="Css/DATABASECSS2.css"> 
+    </head>
+    <body>
+        <div id="page">
+            <div id="top">
+                <div id="menu">
+                    <script>
+                        fetch("/header.html")
+                        .then(response => response.text())
+                        .then(data => {document.getElementById("menu").innerHTML = data;});
+                    </script>
+                </div>
+            </div>
+            <div id="wrap">
+                <div id="side">
+                    <div id="dic-id-mode"></div>
+                    <div id="dic-id-search"></div>
+                </div>
+                <div id="content1">
+                    <br><br>
+                    <h1>Night Prowlers<br>
+                        G-303B79H</h1>
+                    <p>Date Created: 8/20/1979<br>
+                        Size of Group: 4<br>
+                        Group Member Names: Jane Doe, John Doe, Jake Doe, Janice Doe<br>
+                        Group Member DICs: <a id="intlink" href="Amadeus_Wachter.html">XXXXXXX</a>,
+                                            <a id="intlink" href="Dhoxola.html">XXXXXXX</a>, 
+                                            <a id="intlink" href="C15G5632_Elena_Lobos.html">XXXXXXX</a>, 
+                                            <a id="intlink" href="C15G5631_Ferrys.html">XXXXXXX</a>,    
+                </div>
+                <div id="listcolumns">
+                    <div id="dic-result-sort"></div>
+                    <div id="results"></div>
+                    <div hidden id="none"><p>No results, please try again.<p></div>
+                </div>
+            </div>
+        </div>
+        <script src="Scripts/DatabaseFns.JS"></script>
+    </body>
+</html>

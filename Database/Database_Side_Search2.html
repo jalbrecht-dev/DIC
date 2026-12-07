@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en-US">
+    <head>
+        <link rel="stylesheet" href="/Database/Css/DatabaseSideCSS.css"> 
+    </head>
+    <body id="dic-id-search">
+        <div id="inputs">
+            <form id="IdSearch">
+                <h1> ID Database Search (Group)</h1>
+                <ul id="attribute">
+                    <li><label for="id_number"><span class="hover-container">Group ID Number:
+                        <span class="textbox">The first characters of a Group ID is G-<br><br>
+                            The first 3 digits after the dash are simply the numerical order in which a group was created that month. <br><br>
+                            The first letter represents the century of creation. A: 1800, B: 1900, C: 2000, etc.<br><br>  
+                            The two following numbers tell you year within the century.<br><br>  
+                            The letter after describes the month. A: January, B: February, ..., L: December. <br><br>
+                            (Ex. G-010B39I = 10th group to be created and registered in September, 1939) <br><br>
+                            If you do not remember the whole ID, you may put part of it and get results.
+                        </span></span></label></li>
+                    <li><input id="id_number" class="id_number" placeholder = "ex. G-010B39I"></li>
+                    <li><label for="name">Group Name:</label></li>
+                    <li><input id="name" class="name"></li>
+                    <li><label for="date_created"><span class="hover-container">Creation Date Range:
+                        <span class="textbox">Type the date in the format yyyymmdd (no spaces, slashes or dashes). 
+                                            Type the first date in the first box and the last date in the second box.
+                                            If you know the exact date, put it in <i>just</i> the first box.<br><br>
+                                            Ex: 20001201 for December 1st, 2000
+                        </span></span></label></li>
+                    <li><input id="date1" class="date" placeholder = "First date: yyyymmdd"></input> 
+                        to <input id="date2" class="date" placeholder = "Last date: yyyymmdd"></input></li>
+                    <li><label for="size">Size of Group:</label></li> 
+                    <li><input id="size" class="size" placeholder = "ex. 4"></li>
+                    <li><label for="group_member_names">Group Member Name(s):</label></li> 
+                    <li><input id="member1" class="nondate" placeholder = "Member 1: John Doe"><input id="member2" class="nondate" placeholder = "Member 2: Jane Doe"></li>
+                    <li><label for="group_member_ids"><span class="hover-container">Group Member ID(s):
+                        <span class="textbox">The first letter of a D.I.C. ID represents the century of registration. A: 1800, B: 1900, C: 2000, etc.<br><br>  
+                            The two following numbers tell you year within the century.<br><br>  
+                            The letter after describes the month. A: January, B: February, ..., L: December. <br><br> 
+                            The last 4 digits are simply the numerical order in which one was registered that month. <br><br> 
+                            (Ex. B39I0010 = 10th individual to register in September, 1939) <br><br>
+                            If you do not remember the whole ID, you may put part of it and get results.
+                        </span></span></label></li> 
+                    <li><input id="memid1" class="nondate" placeholder = "ID 1: A00A0001"><input id="memid2" class="nondate" placeholder = "ID 2: A00A0002"></li>
+                    <li><input type="submit" id="searchButton" class="submit" value="Search">
+                        <input type="button" id="clearButton" class="submit" value="Clear"></li>
+                    <br>
+                    <li><button><a id="navlink" href ="/Database/DIC_Databaselist.html">See Entire Database</a></button>
+                </ul>
+            </form>
+        </div>
+    </body>
+</html>

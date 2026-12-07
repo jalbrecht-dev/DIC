@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en-US">
+    <head>
+        <title>www.ourDIC/IDDatabase/G-430C03E.com</title>
+        <link rel="stylesheet" href="Css/DATABASECSS2.css"> 
+    </head>
+    <body>
+        <div id="page">
+            <div id="top">
+                <div id="menu">
+                    <script>
+                        fetch("/header.html")
+                        .then(response => response.text())
+                        .then(data => {document.getElementById("menu").innerHTML = data;});
+                    </script>
+                </div>
+            </div>
+            <div id="wrap">
+                <div id="side">
+                    <div id="dic-id-mode"></div>
+                    <div id="dic-id-search"></div>
+                </div>
+                <div id="content1">
+                    <br><br>
+                    <h1>The Affinities<br>
+                        G-430C03E</h1>
+                    <p>Date Created: 5/31/2003<br>
+                        Size of Group: 6<br>
+                        Group Member Names: Alan Maung, Arlo Davis, Hannah Dabrowski, Linda Yazzie, Samuel Kabore, Yesenia Martinez<br>
+                        Group Member DICs: <a id="intlink" href="C03E7834_Alan_Maung.html">C03E7834</a>,
+                                            <a id="intlink" href="C03E7835_Arlo_Davis.html">C03E7835</a>, 
+                                            <a id="intlink" href="C03E7833_Hannah_Dabrowski.html">C03E7833</a>, 
+                                            <a id="intlink" href="C03E7836_Linda_Yazzie.html">C15G5636</a>, 
+                                            <a id="intlink" href="C03E7837_Samuel_Kabore.html">C03E7837</a>, 
+                                            <a id="intlink" href="C03E7838_Yesenia_Martinez.html">C03E7838</a>
+                </div>
+                <div id="listcolumns">
+                    <div id="dic-result-sort"></div>
+                    <div id="results"></div>
+                    <div hidden id="none"><p>No results, please try again.<p></div>
+                </div>
+            </div>
+        </div>
+        <script src="Scripts/DatabaseFns.JS"></script>
+    </body>
+</html>

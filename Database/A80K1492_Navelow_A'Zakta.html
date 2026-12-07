@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en-US">
+    <head>
+        <title>www.ourDIC/IDDatabase/A80K1492.com</title>
+        <link rel="stylesheet" href="Css/DATABASECSS2.css"> 
+    </head>
+    <body>
+        <div id="page">
+            <div id="top">
+                <div id="menu">
+                    <script>
+                        fetch("/header.html")
+                        .then(response => response.text())
+                        .then(data => {document.getElementById("menu").innerHTML = data;});
+                    </script>
+                </div>
+            </div>
+            <div id="wrap">
+                <div id="side">
+                    <div id="dic-id-mode"></div>
+                    <div id="dic-id-search"></div>
+                </div>
+                <div id="content1">
+                    <br><br>
+                    <img src="Img/Portrait_Placeholder.png" alt="Photograph of Navelow" id="headshot">
+                    <h1>Navelow A'Zakta<br>
+                        A80K1492</h1>
+                    <p>Date Joined: 11/8/1880<br>
+                        Species: Aviesta<br>
+                        Current Sex: X<br>
+                        Age: 157<br>
+                        Height: 5'4<br>
+                        Affinity: Hoarder<br>
+                        Energy Color: Bronze <mark style="color: white; background: #994423!important">#994423</mark><br>
+                        Soul Arm: Heater Shield<br>
+                        Host: N<br></p>
+                </div>
+                <div id="listcolumns">
+                    <div id="dic-result-sort"></div>
+                    <div id="results"></div>
+                    <div hidden id="none"><p>No results, please try again.<p></div>
+                </div>
+                <div id="content2">
+                    <h1> Extra Info </h1>
+                    <img src="Img/Soula_placeholder.jpg" alt="Image of Wall of Plume" id="soularm">
+                    <p><b>Soul Arm Description:</b> A bronze heater shield that looks like a pair of folded wings.<br><br>
+                        It absorbs impacts extremely well because of how the feathers are plated allowing for the force to be evenly distributed. 
+                        The feathers hoard the energy from the impact. Each feather has a set limit that it can absorb; it has to be redirected otherwise.</p>
+                        <br>
+                    <p><b>Abilities:</b>
+                        <ul id="bullets">
+                            <li>Aviesta-style Daemon Kai</li>
+                            <li>Advanced Illusion Magic</li>
+                            <li>Advanced Earth Magic</li>
+                            </ul></p> 
+                        <br>
+                    <p><b>Stats:</b></p> 
+                            <br>
+                    <p><b>Affiliations:</b> 
+                            <ul id="bullets">
+                            <li>NYC Venanzi Facilities Overseer</li>
+                            <li>D.I.C. NYC Branch Head</li></ul></p>
+                    <hr></hr>
+                </div>
+                <div id="classified">
+                    <h1>ID Images (Classified)</h1>
+                    <img src="Img/ID-placeholder.jpg" alt="Photograph of ID" id="card">
+                </div>
+            </div>
+        </div>
+        <script src="Scripts/DatabaseFns.JS"></script>
+    </body>
+</html>

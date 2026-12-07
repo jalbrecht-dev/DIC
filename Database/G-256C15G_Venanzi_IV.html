@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en-US">
+    <head>
+        <title>www.ourDIC/IDDatabase/G-256C15G.com</title>
+        <link rel="stylesheet" href="Css/DATABASECSS2.css"> 
+    </head>
+    <body>
+        <div id="page">
+            <div id="top">
+                <div id="menu">
+                    <script>
+                        fetch("/header.html")
+                        .then(response => response.text())
+                        .then(data => {document.getElementById("menu").innerHTML = data;});
+                    </script>
+                </div>
+            </div>
+            <div id="wrap">
+                <div id="side">
+                    <div id="dic-id-mode"></div>
+                    <div id="dic-id-search"></div>
+                </div>
+                <div id="content1">
+                    <br><br>
+                    <h1>Venanzi IV<!--V--><br>
+                        G-256C15G</h1>
+                    <p>Date Created: 7/20/2015<br>
+                        Size of Group: 4<!--5--><br>
+                        Group Member Names: Baiza Adesanya, Francesco Venanzi, Giovanni Venanzi, <!--Narcelos-->Verin Adesanya<br>
+                        Group Member DICs: <a id="intlink" href="C15G5604_Baiza_Adesanya.html">C15G5604</a>,
+                                            <a id="intlink" href="C15G5600_Francesco_Venanzi.html">C15G5600</a>, 
+                                            <a id="intlink" href="C15G5601_Giovanni_Venanzi.html">C15G5601</a>, 
+                                            <!--<a id="intlink" href="C23A3079_Narcelos.html">C23A3079</a>--> 
+                                            <a id="intlink" href="C15G5602_Verin_Adesanya.html">C15G5602</a>  
+                </div>
+                <div id="listcolumns">
+                    <div id="dic-result-sort"></div>
+                    <div id="results"></div>
+                    <div hidden id="none"><p>No results, please try again.<p></div>
+                </div>
+            </div>
+        </div>
+        <script src="Scripts/DatabaseFns.JS"></script>
+    </body>
+</html>

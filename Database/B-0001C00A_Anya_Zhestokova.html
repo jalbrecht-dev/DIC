@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en-US">
+    <head>
+        <title>www.ourDIC/IDDatabase/B-0348C23B.com</title>
+        <link rel="stylesheet" href="Css/DATABASECSS2.css"> 
+    </head>
+    <body>
+        <div id="page">
+            <div id="top">
+                <div id="menu">
+                    <script>
+                        fetch("/header.html")
+                        .then(response => response.text())
+                        .then(data => {document.getElementById("menu").innerHTML = data;});
+                    </script>
+                </div>
+            </div>
+            <div id="wrap">
+                <div id="side">
+                    <div id="dic-id-mode"></div>
+                    <div id="dic-id-search"></div>
+                </div>
+                <div id="content1">
+                    <br><br>
+                    <img src="Img/Portrait_Placeholder.png" alt="Photograph of Anya" id="headshot">
+                    <h1 style="color: gray";> Anya Zhestokova<br>
+                        B-0001C00A</h1>
+                    <p>Date Identified: 2/18/2023<br> 
+                        Species: Human<br>
+                        Sex: F<br>
+                        Age: 30-40<br>
+                        Height: 5'6-6'0<br>
+                        Affinity: Nullifier<br>
+                        Energy Color: Gray <mark style="color: black; background: #7F7F7F!important">#7F7F7F</mark><br>
+                        Soul Arm: Unknown<br>
+                        Host: N<br>
+                        Status: Active</p>
+                </div>
+                <div id="listcolumns">
+                    <div id="dic-result-sort"></div>
+                    <div id="results"></div>
+                    <div hidden id="none"><p>No results, please try again.<p></div>
+                </div>
+                <div id="content2">
+                    <h1> Extra Info </h1>
+                    <p><b>Abilities:</b>
+                            <ul id="bullets">
+                            <li>Vamparachnid-style Daemon Kai</li>
+                            <li>Advanced Mind Magic</li>
+                            <li>Use of Host's Soul Arm</li></ul></p>
+                    <br>
+                    <p><b>Stats:</b></p>
+                        <br>
+                    <p><b>Affiliations:</b> 
+                            <ul id="bullets">
+                            <li>Head of Task Force D</li>
+                            <li>Wanted Criminal by DIC</li></ul></p>
+                    <br>
+                    <p><b>Bounty Details:</b>
+                    <ul id="bullets">
+                            <li>Description: Mass Demon and Host abductor <mark>Kill on Sight</mark></li>
+                            <li>Status: Alive</li>
+                            <li>Confirmed Kills: 1000+</li>
+                            <li>Estimated Kills: 1000+</li>
+                            <li>Location: Unknown</li>
+                            <li>Bounty Amount: $1,000,000</li></ul></p>
+                    <hr></hr>
+                </div>
+                <div id="classified">
+                    <h1>ID Images (Classified)</h1>
+                    <img src="Img/ID-placeholder.jpg" alt="Photograph of ID" id="card"><br><br>
+                </div>
+            </div>
+        </div>
+        <script src="Scripts/DatabaseFns.JS"></script>
+    </body>
+</html>

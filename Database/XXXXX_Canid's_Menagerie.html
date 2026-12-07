@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en-US">
+    <head>
+        <title>www.ourDIC/IDDatabase/XXXXX.com</title>
+        <link rel="stylesheet" href="Css/DATABASECSS2.css"> 
+    </head>
+    <body>
+        <div id="page">
+            <div id="top">
+                <div id="menu">
+                    <script>
+                        fetch("/header.html")
+                        .then(response => response.text())
+                        .then(data => {document.getElementById("menu").innerHTML = data;});
+                    </script>
+                </div>
+            </div>
+            <div id="wrap">
+                <div id="side">
+                    <div id="dic-id-mode"></div>
+                    <div id="dic-id-search"></div>
+                </div>
+                <div id="content1">
+                    <br><br>
+                    <h1>Canid's Menagerie<br>
+                        XXXXX</h1>
+                    <p>Date Created: ??/??/2023<br>
+                        Size of Group: 6<!--7--><br>
+                        Group Member Names: <!--Amelia Nespoli, -->Daniel Flores, Diana Delcour, Fel'Reik, Mesmera, Victor D, Wolf<br>
+                        Group Member DICs: <!--<a id="intlink" href="C24L6782_Amelia_Nespoli.html">C24L6782</a>, -->
+                                            <a id="intlink" href="C22I1220_Daniel_Flores.html">C22I1220</a>, 
+                                            <a id="intlink" href="C22H0623_Diana_Delcour.html">C22H0623</a>, 
+                                            <a id="intlink" href="C22H0624_Fel'Reik.html">C22H0624</a>, 
+                                            <a id="intlink" href="C22E3549_Mesmera.html">C22E3549</a>, 
+                                            <a id="intlink" href="C23D1725_Victor_D.html">C23D1725</a>,
+                                            <a id="intlink" href="C22E3548_Wolf.html">C22E3548</a>   
+                </div>
+                <div id="listcolumns">
+                    <div id="dic-result-sort"></div>
+                    <div id="results"></div>
+                    <div hidden id="none"><p>No results, please try again.<p></div>
+                </div>
+            </div>
+        </div>
+        <script src="Scripts/DatabaseFns.JS"></script>
+    </body>
+</html>

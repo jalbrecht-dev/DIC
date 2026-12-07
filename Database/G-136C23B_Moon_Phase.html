@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en-US">
+    <head>
+        <title>www.ourDIC/IDDatabase/G-136C23B.com</title>
+        <link rel="stylesheet" href="Css/DATABASECSS2.css"> 
+    </head>
+    <body>
+        <div id="page">
+            <div id="top">
+                <div id="menu">
+                    <script>
+                        fetch("/header.html")
+                        .then(response => response.text())
+                        .then(data => {document.getElementById("menu").innerHTML = data;});
+                    </script>
+                </div>
+            </div>
+            <div id="wrap">
+                <div id="side">
+                    <div id="dic-id-mode"></div>
+                    <div id="dic-id-search"></div>
+                </div>
+                <div id="content1">
+                    <br><br>
+                    <h1>Moon Phase<br>
+                        G-136C23B</h1>
+                    <p>Date Created: 2/18/2023<br>
+                        Size of Group: 8<br>
+                        Group Member Names: Aditya Dhanush, Claire Wu, Elyzeryn, Jessica A, Miicrus, Salechn, Silas Ming, Sunei<br>
+                        Group Member DICs: <a id="intlink" href="C22D5389_Aditya_Dhanush.html">C22D5389</a>, 
+                                            <a id="intlink" href="C23B2234_Claire_Wu.html">C23B2234</a>, 
+                                            <a id="intlink" href="C23B2235_Elyzeryn.html">C23B2235</a>, 
+                                            <a id="intlink" href="C23B2236_Jessica_A.html">C23B2236</a>, 
+                                            <a id="intlink" href="C21A3157_Miicrus.html">C21A3157</a>, 
+                                            <a id="intlink" href="C21A3156_Salechn.html">C21A3156</a>, 
+                                            <a id="intlink" href="C22L6221_Silas_Ming.html">C22L6221</a>, 
+                                            <a id="intlink" href="C23B2237_Sunei.html">C23B2237</a></p><br>
+                </div>
+                <div id="listcolumns">
+                    <div id="dic-result-sort"></div>
+                    <div id="results"></div>
+                    <div hidden id="none"><p>No results, please try again.<p></div>
+                </div>
+            </div>
+        </div>
+        <script src="Scripts/DatabaseFns.JS"></script>
+    </body>
+</html>

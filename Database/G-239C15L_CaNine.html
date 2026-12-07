@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en-US">
+    <head>
+        <title>www.ourDIC/IDDatabase/G-239C15L.com</title>
+        <link rel="stylesheet" href="Css/DATABASECSS2.css"> 
+    </head>
+    <body>
+        <div id="page">
+            <div id="top">
+                <div id="menu">
+                    <script>
+                        fetch("/header.html")
+                        .then(response => response.text())
+                        .then(data => {document.getElementById("menu").innerHTML = data;});
+                    </script>
+                </div>
+            </div>
+            <div id="wrap">
+                <div id="side">
+                    <div id="dic-id-mode"></div>
+                    <div id="dic-id-search"></div>
+                </div>
+                <div id="content1">
+                    <br><br>
+                    <h1>CaNine<br>
+                        G-239C15L</h1>
+                    <p>Date Created: 12/16/2015<br>
+                        Size of Group: 9<br>
+                        Group Member Names: Amadeus Wachter, Dhoxola, Elena Lobos, Ferrys, Garinia, Jossel, Muri, Selein, Yula<br>
+                        Group Member DICs: <a id="intlink" href="Amadeus_Wachter.html">XXXXXXX</a>,
+                                            <a id="intlink" href="Dhoxola.html">XXXXXXX</a>, 
+                                            <a id="intlink" href="C15G5632_Elena_Lobos.html">C15G5632</a>, 
+                                            <a id="intlink" href="C15G5631_Ferrys.html">C15G5631</a>, 
+                                            <a id="intlink" href="Garinia.html">XXXXXXX</a>, 
+                                            <a id="intlink" href="Jossel.html">XXXXXXX</a>, 
+                                            <a id="intlink" href="Muri.html">XXXXXXX</a>,
+                                            <a id="intlink" href="Selein.html">XXXXXXX</a>,
+                                            <a id="intlink" href="Yula.html">XXXXXXX</a>    
+                </div>
+                <div id="listcolumns">
+                    <div id="dic-result-sort"></div>
+                    <div id="results"></div>
+                    <div hidden id="none"><p>No results, please try again.<p></div>
+                </div>
+            </div>
+        </div>
+        <script src="Scripts/DatabaseFns.JS"></script>
+    </body>
+</html>

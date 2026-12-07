@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en-US">
+    <head>
+        <title>www.ourDIC/IDDatabase/G-023B73C.com</title>
+        <link rel="stylesheet" href="Css/DATABASECSS2.css"> 
+    </head>
+    <body>
+        <div id="page">
+            <div id="top">
+                <div id="menu">
+                    <script>
+                        fetch("/header.html")
+                        .then(response => response.text())
+                        .then(data => {document.getElementById("menu").innerHTML = data;});
+                    </script>
+                </div>
+            </div>
+            <div id="wrap">
+                <div id="side">
+                    <div id="dic-id-mode"></div>
+                    <div id="dic-id-search"></div>
+                </div>
+                <div id="content1">
+                    <br><br>
+                    <h1>Jackpot<br>
+                        G-023B73C</h1>
+                    <p>Date Created: 3/5/1973<br>
+                        Size of Group: 3<br>
+                        Group Member Names: Kyubik, Robert Wang, Taylor Jones<br>
+                        Group Member DICs: <a id="intlink" href="B73C1023_Kyubik.html">B73C1023</a>,
+                                            <a id="intlink" href="B73C1024_Robert_Wang.html">B73C1024</a>, 
+                                            <a id="intlink" href="B73C1025_Taylor_Jones.html">B73C1025</a> 
+                </div>
+                <div id="listcolumns">
+                    <div id="dic-result-sort"></div>
+                    <div id="results"></div>
+                    <div hidden id="none"><p>No results, please try again.<p></div>
+                </div>
+            </div>
+        </div>
+        <script src="Scripts/DatabaseFns.JS"></script>
+    </body>
+</html>

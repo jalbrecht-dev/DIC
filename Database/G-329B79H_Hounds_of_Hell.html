@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en-US">
+    <head>
+        <title>www.ourDIC/IDDatabase/G-329B79H.com</title>
+        <link rel="stylesheet" href="Css/DATABASECSS2.css"> 
+    </head>
+    <body>
+        <div id="page">
+            <div id="top">
+                <div id="menu">
+                    <script>
+                        fetch("/header.html")
+                        .then(response => response.text())
+                        .then(data => {document.getElementById("menu").innerHTML = data;});
+                    </script>
+                </div>
+            </div>
+            <div id="wrap">
+                <div id="side">
+                    <div id="dic-id-mode"></div>
+                    <div id="dic-id-search"></div>
+                </div>
+                <div id="content1">
+                    <br><br>
+                    <h1>Hounds of Hell<br>
+                        G-329B79H</h1>
+                    <p>Date Created: 8/24/1979<br>
+                        Size of Group: 3<br>
+                        Group Member Names: "Cercul", "Hayzerd", "Syren"<br>
+                        Group Member DICs: <a id="intlink" href="B79H5401_Cercul.html">B79H5401</a>,
+                                            <a id="intlink" href="B79H5402_Hayzerd.html">B79H5402</a>, 
+                                            <a id="intlink" href="B79H5403_Syren.html">B79H5403</a>  
+                </div>
+                <div id="listcolumns">
+                    <div id="dic-result-sort"></div>
+                    <div id="results"></div>
+                    <div hidden id="none"><p>No results, please try again.<p></div>
+                </div>
+            </div>
+        </div>
+        <script src="Scripts/DatabaseFns.JS"></script>
+    </body>
+</html>

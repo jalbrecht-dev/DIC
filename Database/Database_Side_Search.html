@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en-US">
+    <head>
+        <link rel="stylesheet" href="/Database/Css/DatabaseSideCSS.css"> 
+    </head>
+    <body>
+        <div id="inputs">
+            <form id="IdSearch">
+                <h1> ID Database Search (Individual)</h1>
+                <ul id="attribute">
+                    <li><label for="id_number"><span class="hover-container">ID Number:
+                        <span class="textbox">The first letter of a D.I.C. ID represents the century of registration. A: 1800, B: 1900, C: 2000, etc.<br><br>  
+                            The two following numbers tell you year within the century.<br><br>  
+                            The letter after describes the month. A: January, B: February, ..., L: December. <br><br> 
+                            The last 4 digits are simply the numerical order in which one was registered that month. <br><br> 
+                            (Ex. B39I0010 = 10th individual to register in September, 1939) <br><br>
+                            If you do not remember the whole ID, you may put part of it and get results.
+                        </span></span></label></li>
+                    <li><input id="id_number" class="id_number" placeholder = "ex. A00A0101"></li>
+                    <li><label for="name">Name:</label></li>
+                    <li><input id="name" class="name" placeholder = "ex. John Doe"></li>
+                    <li><label for="date_registered"><span class="hover-container">Register Date Range:
+                        <span class="textbox">Type the date in the format yyyymmdd (no spaces, slashes or dashes). 
+                                            Type the first date in the first box and the last date in the second box.
+                                            If you know the exact date, put it in <i>just</i> the first box.<br><br>
+                                            Ex: 20001201 for December 1st, 2000
+                        </span></span></label></li>
+                    <li><input id="date1" class="date" placeholder = "First date: yyyymmdd"></input> 
+                        to <input id="date2" class="date" placeholder = "Last date: yyyymmdd"></input></li>
+                    <li><label for="species"><span class="hover-container">Species:
+                        <span class="textbox">The plus sign allows you to seach for a hybrid of two species. If you do not know if the individual 
+                                is a hybrid, they will still show up in the results if you search for only one of their parent species.<br><br>  
+                                For more information about Demon species, please see the Species Guide tab.
+                        </span></span></label></li>
+                    <li><select id="species1" class="nondate">
+                            <option value=""></option>
+                            <option value="Daschiman">Daschiman</option>
+                            <option value="Selachiman">Selachiman</option>
+                            <option value="Angel">Angel</option>
+                            <option value="Aviesta">Aviesta</option>
+                            <option value="Beringai">Beringai</option>
+                            <option value="Carcharian">Carcharian</option>
+                            <option value="Chiropta">Chiropta</option>
+                            <option value="Critapora">Critapora</option>
+                            <option value="Crusteniad">Crusteniad</option>
+                            <option value="Delphora">Delphora</option>
+                            <option value="Dracoveri">Dracoveri</option>
+                            <option value="Earth Dracoveri">Earth Dracoveri</option>
+                            <option value="Fire Dracoveri">Fire Dracoveri</option>
+                            <option value="Ice Dracoveri">Ice Dracoveri</option>
+                            <option value="Lightning Dracoveri">Lightning Dracoveri</option>
+                            <option value="Nature Dracoveri">Nature Dracoveri</option>
+                            <option value="Water Dracoveri">Water Dracoveri</option>
+                            <option value="Wind Dracoveri">Wind Dracoveri</option>
+                            <option value="Dynera">Dynera</option>
+                            <option value="Human">Human</option>
+                            <option value="Jubaten">Jubaten</option>
+                            <option value="Juvati">Juvati</option>
+                            <option value="Leovati">Leovati</option>
+                            <option value="Luciferian">Luciferian</option>
+                            <option value="Luciferian Baphomet">Luciferian Baphomet</option>
+                            <option value="Luciferian Concubi">Luciferian Concubi</option>
+                            <option value="Luciferian Imp">Luciferian Imp</option>
+                            <option value="Lupethre">Lupethre</option>
+                            <option value="Morbuli">Morbuli</option>
+                            <option value="Pandinitun">Pandinitun</option>
+                            <option value="Pescari">Pescari</option>
+                            <option value="Sephlorin">Sephlorin</option>
+                            <option value="Serpenteshri">Serpenteshri</option>
+                            <option value="Setalova">Setalova</option>
+                            <option value="Spiderian">Spiderian</option>
+                            <option value="Spirit">Spirit</option>
+                            <option value="Umbrati">Umbrati</option>
+                            <option value="Vamparachnid">Vamparachnid</option>
+                            <option value="Vulpeserin">Vulpeserin</option>
+                        </select> 
+                        + <select id="species2" class="nondate">
+                            <option value=""></option>
+                            <option value="Daschiman">Daschiman</option>
+                            <option value="Selachiman">Selachiman</option>
+                            <option value="Angel">Angel</option>
+                            <option value="Aviesta">Aviesta</option>
+                            <option value="Beringai">Beringai</option>
+                            <option value="Carcharian">Carcharian</option>
+                            <option value="Chiropta">Chiropta</option>
+                            <option value="Critapora">Critapora</option>
+                            <option value="Crusteniad">Crusteniad</option>
+                            <option value="Delphora">Delphora</option>
+                            <option value="Dracoveri">Dracoveri</option>
+                            <option value="Earth Dracoveri">Earth Dracoveri</option>
+                            <option value="Fire Dracoveri">Fire Dracoveri</option>
+                            <option value="Ice Dracoveri">Ice Dracoveri</option>
+                            <option value="Lightning Dracoveri">Lightning Dracoveri</option>
+                            <option value="Nature Dracoveri">Nature Dracoveri</option>
+                            <option value="Water Dracoveri">Water Dracoveri</option>
+                            <option value="Wind Dracoveri">Wind Dracoveri</option>
+                            <option value="Dynera">Dynera</option>
+                            <option value="Human">Human</option>
+                            <option value="Jubaten">Jubaten</option>
+                            <option value="Juvati">Juvati</option>
+                            <option value="Leovati">Leovati</option>
+                            <option value="Luciferian">Luciferian</option>
+                            <option value="Luciferian Baphomet">Luciferian Baphomet</option>
+                            <option value="Luciferian Imp">Luciferian Imp</option>
+                            <option value="Luciferian Succubus">Luciferian Succubus</option>
+                            <option value="Lupethre">Lupethre</option>
+                            <option value="Morbuli">Morbuli</option>
+                            <option value="Pandinitun">Pandinitun</option>
+                            <option value="Pescari">Pescari</option>
+                            <option value="Sephlorin">Sephlorin</option>
+                            <option value="Serpenteshri">Serpenteshri</option>
+                            <option value="Setalova">Setalova</option>
+                            <option value="Spiderian">Spiderian</option>
+                            <option value="Spirit">Spirit</option>
+                            <option value="Umbrati">Umbrati</option>
+                            <option value="Vamparachnid">Vamparachnid</option>
+                            <option value="Vulpeserin">Vulpeserin</option>
+                        </select>
+                    </li>
+                    <li><label for="affinity">Affinity:</label></li> 
+                    <li><select id="affinity" class="nondate">
+                            <option value=""></option>
+                            <option value="Absorber">Absorber</option>
+                            <option value="Granter">Granter</option>
+                            <option value="Hoarder">Hoarder</option>
+                            <option value="Nullifier">Nullifier</option>
+                            <option value="Regulator">Regulator</option>
+                            <option value="Thrasher">Thrasher</option> 
+                        </select>
+                    </li>
+                    <li><label for="host"><span class="hover-container">Host(Y/N):
+                        <span class="textbox">Select Y if searching for a demon that has a host OR a human host. No if otherwise.</span></span></label></li> 
+                    <li><select id="host" class="nondate">
+                            <option value=""></option>
+                            <option value="Y">Y</option>
+                            <option value="N">N</option>
+                        </select>
+                    </li>
+                    <li><label for="energy_color"><span class="hover-container">Energy color:
+                        <span class="textbox">The colors are arranged in the way that which demons name colors. 
+                                They have 7 main colors: Red(Lii), Yellow(Dii), Green(Vii), Blue(Pii), Purple(Mii), White(Gii), Black(Sii). 
+                                They also have words to describe colors in between.<br><br> 
+                                For example, Orange(Tii), Cyan(Bii), and Gray(Zii) have names that translate easily into English. 
+                                Fii is between yellow and green, including chartreuse, moss, and pear. 
+                                Nii is between blue and purple, ranging from indigo to periwinkle.
+                                Rii is between purple and red, examples including pink, magenta, and burgundy.
+                                Wii encompasses the colors of dirt and sand which imply brown to beige.<br><br>
+                                (Translation note: double i's in demonic produce the sound /aI/, so Dii is pronounced die, Mii as my, Pii as pie.)
+                        </span></span></label></li> 
+                    <li><select id="energy_color" class="nondate">
+                            <option value=""></option>
+                            <option value="Red">Red</option> <!--Lii-->
+                            <option value="Orange">Orange</option> <!--Tii-->
+                            <option value="Yellow">Yellow</option> <!--Dii-->
+                            <option value="Yellow-Green">Yellow-Green</option> <!--Fii-->
+                            <option value="Green">Green</option> <!--Vii-->
+                            <option value="Cyan">Cyan</option> <!--Bii-->
+                            <option value="Blue">Blue</option> <!--Pii-->
+                            <option value="Blue-Purple">Blue-Purple</option> <!--Nii-->
+                            <option value="Purple">Purple</option> <!--Mii-->
+                            <option value="Purple-Red">Purple-Red</option> <!--Rii-->
+                            <option value="White">White</option> <!--Gii-->
+                            <option value="Gray">Gray</option> <!--Zii-->
+                            <option value="Black">Black</option> <!--Sii-->
+                            <option value="Brown">Brown</option> <!--Wii-->
+                        </select>
+                    </li>
+                    <li><label for="soul_arm">Soul Arm:</label></li> 
+                    <li><input id="soul_arm" class="soul_arm" placeholder = "ex. sword"></li>
+                    <li><input type="submit" id="searchButton" class="submit" value="Search">
+                        <input type="submit" id="clearButton" class="submit" value="Clear"></li>
+                    <br>
+                    <li><button><a id="navlink" href ="/Database/DIC_Databaselist.html">See Entire Database</a></button></li>
+                </ul>
+            </form>
+        </div>
+    </body>
+</html>
