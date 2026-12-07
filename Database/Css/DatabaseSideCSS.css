@@ -1,0 +1,18 @@
+button {background-color:#c56846; color:whitesmoke;
+        font-size: 16px; font-family: monospace;}
+
+#attribute {list-style: none; padding-left: 0;
+        display:grid; grid-template-columns: 30% 70%;
+        width: 670px}
+
+select {font-size:14px; font-family:monospace;}
+
+.hover-container {position: relative; display: inline-block; cursor: pointer; color: #994423;}
+
+.textbox {display: none; position: absolute; left: 125%; width: 600px; padding: 15px;
+                background-color: whitesmoke; color: black; font-weight: normal;
+                border: 1px solid whitesmoke; border-radius: 4px; box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1); z-index: 10;}
+
+.hover-container:hover .textbox {display: block;}
+
+li {font-size:16px; padding: 5px 5px 5px 5px; font-family:monospace;}

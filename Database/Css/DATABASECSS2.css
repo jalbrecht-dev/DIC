@@ -1,0 +1,30 @@
+@import "/CSS/DICSS.css";
+        
+#wrap {display:grid; grid-template-columns: repeat(2, minmax(600px, 1fr));
+        #listcolumns {grid-column: 1 / -1;}
+        #content2 {grid-column: 1 / -1;}
+        #classified {grid-column: 1 / -1;}}
+
+#dic-id-search {background-color:#ecc1b1; border: solid 5px #994423; 
+        font-weight:bold; font-size: 16px;
+        padding: 10px 10px 10px 20px; float: left;}
+
+#content1 {padding: 15px 0px 0px 50px;}
+
+#resultsList {display:grid; grid-template-columns: repeat(5, minmax(20px, 1fr)); border: 1px solid;
+                list-style: none;}
+
+#content2 {padding: 15px 0px 0px 0px;}
+
+#classified {color:#c56846;
+        padding: 15px 0px 0px 0px;}
+
+h1 {text-align:left; font-size:24px;}
+
+#headshot {border: solid 5px #994423;
+    width: 40%; float: right;}
+
+#soularm {border: solid 5px #994423;
+    width: 20%; float: right; margin-left: 50px}
+
+#card {width: 30%}
