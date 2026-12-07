@@ -1,0 +1,13 @@
+#menu {background-color:#c56846; padding: 10px 10px 10px 10px; font-weight:bold; font-size: 16px; font-family: monospace; color: whitesmoke;}
+
+button {background-color:#c56846; color:whitesmoke; font-size: 16px; font-family: monospace;
+        padding: 5px 10px; border-color: #994423;
+        transition: background-color 0.5s ease, color 0.5s ease;}
+
+button:hover {background-color: #ecc1b1; color: #c56846;}
+
+nav {text-align:center}
+
+#navlink {text-decoration:none; color:whitesmoke;}
+
+#navlink:hover {color: #c56846;}

@@ -1,0 +1,17 @@
+#page {margin-left: 50px; margin-right: 50px;}
+
+#wrap {padding: 20px 0px 20px 0px;}
+
+body {background-color:whitesmoke; font-family: monospace;} 
+
+h1 {text-align:center; font-size:36px; font-weight:bold; font-family: monospace;}
+
+p {font-size:16px; font-family: monospace;}
+
+#intlink {text-decoration:none; color:#994423;}
+
+#intlink:hover {color: #c56846;}
+
+#classified {color:#c56846; padding: 15px 0px 0px 0px;}
+
+#h2 {font-size:24px; font-family: monospace; font-weight:bold;}
