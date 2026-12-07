@@ -1,0 +1,17 @@
+@import "/CSS/DICSS.css";
+
+button {background-color:#c56846;color:whitesmoke; font-size: 16px; font-family: monospace;}
+
+h1 {font-size:24px;}
+
+select {font-size:14px; font-family:monospace;}
+
+#lists {display:grid; grid-template-columns: repeat(3, minmax(400px, 1fr)); background-color:#ecc1b1}
+
+#Individual {border: solid 5px #994423; padding: 20px 20px 20px 20px;}
+
+#Group {border-top: solid 5px #994423; border-bottom: solid 5px #994423; padding: 20px 20px 20px 20px;}
+
+#Bounty {border: solid 5px #994423; padding: 20px 20px 20px 20px;}
+
+li {list-style: none; font-family: monospace; font-size: 16px;}
