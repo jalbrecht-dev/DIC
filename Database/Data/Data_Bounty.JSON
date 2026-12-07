@@ -1,0 +1,32 @@
+{"B-0001C00A": {"Name": "Anya Zhestokova", "Date Identified": "1/1/2000", "Date Code": 20000101, "Species": ["Human"], 
+            "Affinity": "Nullifier", "Host": "N", "Energy Color": "Gray" , "Soul Arm": "Unknown", "Status": "Active"},
+
+ "B-C19K8752": {"Name": "Bruke", "Date Identified": "1/12/2021", "Date Code": 20210112, "Species": ["Dynera", "Daschiman"], 
+            "Affinity": "Absorber", "Host": "N", "Energy Color": "Yellow-Green" , "Soul Arm": "Battle Axe", "Status": "Neutralized"},
+
+ "B-0650C21K": {"Name": "Tiidas", "Date Identified": "11/24/2021", "Date Code": 20211124, "Species": ["Pandinitun", "Daschiman"], 
+            "Affinity": "Thrasher", "Host": "N", "Energy Color": "Orange" , "Soul Arm": "Karambit with chain", "Status": "Neutralized"},
+
+ "B-0651C21K": {"Name": "Piieko", "Date Identified": "11/24/2021", "Date Code": 20211124, "Species": ["Vamparachnid", "Daschiman"],
+            "Affinity": "Regulator", "Host": "N", "Energy Color": "Blue", "Soul Arm": "Garrote", "Status": "Neutralized"},
+
+ "B-0349C22H": {"Name": "Deza", "Date Identified": "8/19/2022", "Date Code": 20220819, "Species": ["Serpenteshri", "Daschiman"],
+            "Affinity": "Granter", "Host": "N", "Energy Color": "Green", "Soul Arm": null, "Status": "Neutralized"},
+
+ "B-0304C22J": {"Name": "Ovacrus", "Date Identified": "10/18/2022", "Date Code": 20221018, "Species": ["Dracoveri", "Fire Dracoveri", "Daschiman"],
+            "Affinity": "Thrasher", "Host": "N", "Energy Color": "Purple", "Soul Arm": null, "Status": "Neutralized"},
+
+ "B-0010C22K": {"Name": "Zinistar", "Date Identified": "11/2/2022", "Date Code": 20221102, "Species": ["Jubaten", "Daschiman"],
+            "Affinity": "Hoarder", "Host": "N", "Energy Color": "Green-Blue", "Soul Arm": null, "Status": "Neutralized"},
+ 
+ "B-0041C22K": {"Name": "Talen", "Date Identified": "11/9/2022", "Date Code": 20221109, "Species": ["Aviesta", "Daschiman"],
+            "Affinity": "Absorber", "Host": "N", "Energy Color": "Yellow", "Soul Arm": null, "Status": "Neutralized"},
+
+ "B-0395C23B": {"Name": "Sabien Ratte", "Date Identified": "1/23/2023", "Date Code": 20230123, "Species": ["Human"], 
+            "Affinity": "Regulator", "Host": "N", "Energy Color": "Blue", "Soul Arm": "Rapier Sword", "Status": "Unknown"},
+
+ "B-0347C23B": {"Name": "Yuriko Shiraki", "Date Identified": "2/18/2023", "Date Code": 20230218, "Species": ["Human"],
+            "Affinity": "Nullifier", "Host": "Y", "Energy Color": "Yellow", "Soul Arm": "Camera", "Status": "Neutralized"},
+ 
+ "B-0348C23B": {"Name": "Liiciata", "Date Identified": "2/18/2023", "Date Code": 20230218, "Species": ["Vamparachnid", "Daschiman"],
+            "Affinity": "Hoarder", "Host": "Y", "Energy Color": "Red", "Soul Arm": "Kusarigama, mini scythe", "Status": "Neutralized"}}
