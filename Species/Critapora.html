@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en-US">
+    <head>
+        <title>www.ourDIC/Specieslist/Critapora.com</title>
+        <link rel="stylesheet" href="Css/SpeciesPagesCSS.css"> 
+    </head>
+    <body>
+        <div id="page">
+            <div id="top">
+                <div id="menu">
+                    <script>
+                        fetch("/header.html")
+                        .then(response => response.text())
+                        .then(data => {document.getElementById("menu").innerHTML = data;});
+                    </script>
+                </div>
+            </div>
+            <div id="wrap">
+                <div id="image">
+                    <img src="/Species/Img/Critapora_placeholder.png" alt="Critapora Image" id="Pictures">
+                    <img src="/Species/Img/Critapora_placeholder.png" alt="Critapora Image" id="Pictures">
+                </div>
+                <div id="content1"><h1>Critapora</h1>
+                    <p>Physical Description</p>
+                </div>
+                <div id="content2">
+                    <h1>Abilities</h1>
+                    <p>Abilities Description</p> 
+                </div>
+                <div id="classified">
+                </div>
+            </div>
+        </div>
+    </body>
+</html>
