@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en-US">
+    <head>
+        <title>www.ourDIC/IDDatabase.com</title>
+        <link rel="stylesheet" href="/Css/DatabaseMainCSS.css"> 
+    </head>
+    <body>
+        <div id="page">
+            <div id="top">
+                <div id="menu">
+                    <script>
+                        fetch("/header.html")
+                        .then(response => response.text())
+                        .then(data => {document.getElementById("menu").innerHTML = data;});
+                    </script>
+                </div>
+            </div>
+            <div id="wrap">
+                <div id="dic-id-mode"></div>
+                <div id="dic-id-search"></div>
+                <div id="listcolumns">
+                    <div id="dic-result-sort"></div>
+                    <div id="results"></div>
+                    <div hidden id="none"><p>No results, please try again.<p></div>
+                </div>
+                <br>
+            </div>
+        </div>
+        <script src="/Database/Scripts/DatabaseFns.JS"></script>
+    </body>
+</html>

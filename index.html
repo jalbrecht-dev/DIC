@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en-US">
+    <head>
+        <title>www.ourDIC.com</title>
+        <link rel="stylesheet" href="Css/DICSS.css">
+    </head>
+    <body id="dic-main-page">
+        <div id="page">
+            <div id="top">
+                <div id="menu">
+                    <script>
+                        fetch("header.html")
+                        .then(response => response.text())
+                        .then(data => {document.getElementById("menu").innerHTML = data;});
+                    </script>
+                </div>
+            </div>
+            <div id="wrap">
+                <div id="content">
+                    <h1> Welcome to the Demon Immigration Collective </h1>
+                    <p> Better known as the <b><abbr>D.I.C</abbr></b>, this organization's goal is to ensure the lives of 
+                        <a id="intlink" href="DIC_Speciesguide.html">Demons</a> in the Human Realm are safe, secure, and comfortable. 
+                        Founded by Culva A'Zakta in the 1500s, but fully established as a collective entity in the year 1800, the D.I.C. 
+                        has served as a supporter, a protector, and a new beginning for countless Demons across the Earth.</p>
+                    <br><br>
+                    <p></p>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>

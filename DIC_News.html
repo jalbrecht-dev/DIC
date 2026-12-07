@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en-US">
+    <head>
+        <title>www.ourDIC/SpeciesGuide.com</title>
+        <link rel="stylesheet" href="Css/DICSS.css">
+        <link rel="stylesheet" href="Css/HeaderCSS.css">
+    </head>
+    <body id="dic-news">
+        <div id="page">
+            <div id="top">
+                <div id="menu">
+                    <script>
+                        fetch("header.html")
+                        .then(response => response.text())
+                        .then(data => {document.getElementById("menu").innerHTML = data;});
+                    </script> 
+                </div>
+            </div>
+            <div id="wrap">
+                <div id="content">
+                    <h1>News</h1>
+                    <p>Lorem Ipsum<br><br>
+                        Lorem Ipsum<br><br></p>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>

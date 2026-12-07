@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en-US">
+    <head>
+        <title>www.ourDIC/SpeciesGuide.com</title>
+        <link rel="stylesheet" href="Css/DICSS.css">
+        <link rel="stylesheet" href="Css/HeaderCSS.css">
+    </head>
+    <body id="dic-species-guide">
+        <div id="page">
+            <div id="top">
+                <div id="menu">
+                    <script>
+                        fetch("header.html")
+                        .then(response => response.text())
+                        .then(data => {document.getElementById("menu").innerHTML = data;});
+                    </script> 
+                </div>
+            </div>
+            <div id="wrap">
+                <div id="content">
+                    <h1>Find a D.I.C. Center</h1>
+                    <p>Location: *fixed address*</p> <br> <!--Insert an image here of location-->
+                </div>
+                <hr>
+                <div id="classified">
+                    <h1 id="h2">Classified</h1>
+                    <p>For those who wish to register online, please visit the following link: 
+                        <!--<a id="intlink" href="">www.DFSOCC.com</a>--></p>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>
