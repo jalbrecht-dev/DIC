@@ -1,0 +1,22 @@
+@import "/CSS/DICSS.css";
+        
+#wrap {display:grid; grid-template-columns: repeat(2, minmax(600px, 1fr));
+        padding: 50px 0px 20px 0px;
+        #content2 {grid-column: 1 / -1;}
+        #classified {grid-column: 1 / -1;}}
+
+#content1 {padding: 15px 0px 0px 50px;}
+
+#content2 {padding: 15px 0px 0px 0px;}
+
+#classified {color:#c56846;
+        padding: 15px 0px 0px 0px;}
+
+h1 {text-align:left; font-size:24px;}
+
+#image {border: solid 5px #994423;}
+
+img {max-width: 50%; height: auto; display: block; float: left;}
+
+li {font-size:16px;
+    padding: 5px 5px 5px 5px;}
