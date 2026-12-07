@@ -1,0 +1,200 @@
+{"A00A0001": {"Name": "Culva A'Zakta", "Date Joined": "1/1/1800", "Date Code": 18000101, "Species": ["Earth Dracoveri", "Dracoveri", "Daschiman"], 
+            "Affinity": "Granter", "Host": "N", "Energy Color": "Brown" , "Soul Arm": "Unknown"},
+
+ "A32E4430": {"Name": "Huliza", "Date Joined": "5/30/1832", "Date Code": 18320530, "Species": ["Vulpeserin", "Daschiman"], 
+            "Affinity": "Absorber", "Host": "N", "Energy Color": null , "Soul Arm": "Unknown"},
+
+ "A48F3452": {"Name": "Piishone", "Date Joined": "6/22/1848", "Date Code": 18480622, "Species": ["Serpenteshri", "Nature Dracoveri", "Dracoveri", "Daschiman"], 
+            "Affinity": "Regulator", "Host": "N", "Energy Color": null , "Soul Arm": "Unknown"},
+
+ "A59K4223": {"Name": "Nugruvi", "Date Joined": "11/16/1859", "Date Code": 18591116, "Species": ["Vulpeserin", "Daschiman"], 
+            "Affinity": "Thrasher", "Host": "N", "Energy Color": null , "Soul Arm": "Unknown"},
+
+ "A80K1492": {"Name": "Navelow A'Zakta", "Date Joined": "11/8/1880", "Date Code": 18801108, "Species": ["Aviesta", "Daschiman"],
+            "Affinity": "Hoarder", "Host": "N", "Energy Color": "Brown", "Soul Arm": "Heater Shield"},
+
+ "C06C1394": {"Name": "Zorosa", "Date Joined": "3/9/2006", "Date Code": 20060309, "Species": ["Vulpeserin", "Daschiman"],
+            "Affinity": "Nullifier", "Host": "N", "Energy Color": "Red", "Soul Arm": "Rings/hoops"},
+
+ "C10J3546": {"Name": "Warren Park", "Date Joined": "10/15/2010", "Date Code": 20101015, "Species": ["Human"],
+            "Affinity": "Thrasher", "Host": "N", "Energy Color": "Purple", "Soul Arm": null},
+
+ "C13H9634": {"Name": "Belza", "Date Joined": "8/31/2013", "Date Code": 20130831, "Species": ["Aviesta", "Spirit"],
+            "Affinity": "Hoarder", "Host": "N", "Energy Color": "Gray", "Soul Arm": "Handgun"},
+ 
+ "C15G5600": {"Name": "Francesco Venanzi", "Date Joined": "7/20/2015", "Date Code": 20150720, "Species": ["Human"],
+            "Affinity": "Thrasher", "Host": "N", "Energy Color": "Purple-Red", "Soul Arm": "Brass Knuckles"},
+
+ "C15G5601": {"Name": "Giovanni Venanzi", "Date Joined": "7/20/2015", "Date Code": 20150720, "Species": ["Human"],
+            "Affinity": "Granter", "Host": "N", "Energy Color": "Purple", "Soul Arm": "Stethoscope"},
+ 
+ "C15G5602": {"Name": "Verin Adesanya", "Date Joined": "7/20/2015", "Date Code": 20150720, "Species": ["Vulpeserin", "Daschiman"],
+            "Affinity": "Absorber", "Host": "N", "Energy Color": "Blue", "Soul Arm": "Glaive, Polearm"},
+
+ "C15G5603": {"Name": "Norisse Adesanya", "Date Joined": "7/20/2015", "Date Code": 20150720, "Species": ["Human", "Vulpeserin"], 
+            "Affinity": "Granter", "Host": "N", "Energy Color": "Cyan", "Soul Arm": null},
+
+ "C15G5604": {"Name": "Baiza Adesanya", "Date Joined": "7/20/2015", "Date Code": 20150720, "Species": ["Human"],
+            "Affinity": "Regulator", "Host": "N", "Energy Color": "Green", "Soul Arm": "Records"},
+
+ "C15G5605": {"Name": "Ken'Suri", "Date Joined": "7/20/2015", "Date Code": 20150720, "Species": ["Dynera", "Spirit"],
+            "Affinity": "Granter", "Host": "N", "Energy Color": "Blue", "Soul Arm": null},
+
+ "C15G5606": {"Name": "Charsele", "Date Joined": "7/20/2015", "Date Code": 20150720, "Species": ["Juvati", "Daschiman"],
+            "Affinity": "Regulator", "Host": "N", "Energy Color": "Yellow-Green", "Soul Arm": null},
+
+ "C15G5607": {"Name": "Jadys", "Date Joined": "7/20/2015", "Date Code": 20150720, "Species": ["Luciferian Baphomet", "Luciferian", "Daschiman"],
+            "Affinity": "Hoarder", "Host": "N", "Energy Color": "Green", "Soul Arm": null},
+
+ "C15G5608": {"Name": "Selor", "Date Joined": "7/20/2015", "Date Code": 20150720, "Species": ["Sephlorin", "Selachiman"],
+            "Affinity": "Regulator", "Host": "N", "Energy Color": "Yellow", "Soul Arm": null},
+
+ "C15G5609": {"Name": "Liichora", "Date Joined": "7/20/2015", "Date Code": 20150720, "Species": ["Vamparachnid", "Daschiman"],
+            "Affinity": "Nullifier", "Host": "N", "Energy Color": "Red", "Soul Arm": null},
+
+ "C15G5610": {"Name": "Diilona", "Date Joined": "7/20/2015", "Date Code": 20150720, "Species": ["Spiderian", "Daschiman"],
+            "Affinity": "Thrasher", "Host": "N", "Energy Color": "Yellow", "Soul Arm": null},
+
+ "C15G5611": {"Name": "Tiishai", "Date Joined": "7/20/2015", "Date Code": 20150720, "Species": ["Vamparachnid", "Spiderian", "Daschiman"],
+            "Affinity": "Regulator", "Host": "N", "Energy Color": "Orange", "Soul Arm": null},
+
+ "C15G5612": {"Name": "Tiilus", "Date Joined": "7/20/2015", "Date Code": 20150720, "Species": ["Vamparachnid", "Spiderian", "Daschiman"],
+            "Affinity": "Hoarder", "Host": "N", "Energy Color": "Orange", "Soul Arm": null},
+
+ "C15G5613": {"Name": "Mayn", "Date Joined": "7/20/2015", "Date Code": 20150720, "Species": ["Leovati", "Daschiman"],
+            "Affinity": "Regulator", "Host": "N", "Energy Color": null, "Soul Arm": null},
+        
+ "C15G5614": {"Name": "Pridola", "Date Joined": "7/20/2015", "Date Code": 20150720, "Species": ["Leovati", "Daschiman"],
+            "Affinity": "Absorber", "Host": "N", "Energy Color": null, "Soul Arm": null},
+
+ "C15G5615": {"Name": "Rikoshay", "Date Joined": "7/20/2015", "Date Code": 20150720, "Species": ["Chiropta", "Daschiman"],
+            "Affinity": "Hoarder", "Host": "N", "Energy Color": null, "Soul Arm": null},
+
+ "C15G5616": {"Name": "Aroditi", "Date Joined": "7/20/2015", "Date Code": 20150720, "Species": ["Luciferian Concubi", "Luciferian", "Daschiman"],
+            "Affinity": "Granter", "Host": "N", "Energy Color": null, "Soul Arm": null},
+
+ "C15G5617": {"Name": "Leria", "Date Joined": "7/20/2015", "Date Code": 20150720, "Species": ["Luciferian Imp", "Luciferian", "Daschiman"],
+            "Affinity": "Nullifier", "Host": "N", "Energy Color": null, "Soul Arm": null},
+
+ "C15G5618": {"Name": "Erox", "Date Joined": "7/20/2015", "Date Code": 20150720, "Species": ["Luciferian Concubi", "Luciferian", "Daschiman"],
+            "Affinity": "Granter", "Host": "N", "Energy Color": null, "Soul Arm": null},
+
+ "C15G5619": {"Name": "Sataka", "Date Joined": "7/20/2015", "Date Code": 20150720, "Species": ["Luciferian Imp", "Luciferian", "Daschiman"],
+            "Affinity": "Regulator", "Host": "N", "Energy Color": null, "Soul Arm": null},
+
+ "C15G5620": {"Name": "Pinzir", "Date Joined": "7/20/2015", "Date Code": 20150720, "Species": ["Crustiniad", "Selachiman"],
+            "Affinity": "Hoarder", "Host": "Y", "Energy Color": null, "Soul Arm": null},
+
+ "C15G5621": {"Name": "Viibrik", "Date Joined": "7/20/2015", "Date Code": 20150720, "Species": ["Pandinitun", "Daschiman"],
+            "Affinity": "Nullifier", "Host": "Y", "Energy Color": null, "Soul Arm": null},
+
+ "C15G5622": {"Name": "Marco Martelli", "Date Joined": "7/20/2015", "Date Code": 20150720, "Species": ["Human"],
+            "Affinity": "Regulator", "Host": "Y", "Energy Color": null, "Soul Arm": null},
+
+ "C15G5623": {"Name": "Berig", "Date Joined": "7/20/2015", "Date Code": 20150720, "Species": ["Beringai", "Daschiman"],
+            "Affinity": "Granter", "Host": "Y", "Energy Color": null, "Soul Arm": null},
+
+ "C15G5624": {"Name": "Vivek Mehta", "Date Joined": "7/20/2015", "Date Code": 20150720, "Species": ["Human"],
+            "Affinity": "Hoarder", "Host": "Y", "Energy Color": null, "Soul Arm": null},
+        
+ "C15G5625": {"Name": "Coronopi", "Date Joined": "7/20/2015", "Date Code": 20150720, "Species": ["Luciferian Baphomet", "Luciferian", "Daschiman"],
+            "Affinity": "Thrasher", "Host": "N", "Energy Color": null, "Soul Arm": null},
+
+ "C15G5626": {"Name": "Veloci", "Date Joined": "7/20/2015", "Date Code": 20150720, "Species": ["Jubaten", "Daschiman"],
+            "Affinity": "Regulator", "Host": "N", "Energy Color": null, "Soul Arm": null},
+
+ "C15G5627": {"Name": "Korol", "Date Joined": "7/20/2015", "Date Code": 20150720, "Species": ["Pescari", "Selachiman"],
+            "Affinity": "Thrasher", "Host": "N", "Energy Color": null, "Soul Arm": null},
+
+ "C15G5628": {"Name": "Raleko", "Date Joined": "7/20/2015", "Date Code": 20150720, "Species": ["Spiderian", "Daschiman"],
+            "Affinity": "Hoarder", "Host": "N", "Energy Color": null, "Soul Arm": null},
+
+ "C15G5629": {"Name": "Liichn", "Date Joined": "7/20/2015", "Date Code": 20150720, "Species": ["Vamparachnid", "Daschiman"],
+            "Affinity": "Thrasher", "Host": "N", "Energy Color": null, "Soul Arm": null},
+
+ "C15G5630": {"Name": "Mesovra", "Date Joined": "7/20/2015", "Date Code": 20150720, "Species": ["Fire Dracoveri", "Dracoveri", "Daschiman"],
+            "Affinity": "Hoarder", "Host": "N", "Energy Color": null, "Soul Arm": null},
+
+ "C15G5631": {"Name": "Ferrys", "Date Joined": "7/20/2015", "Date Code": 20150720, "Species": ["Lupethre", "Daschiman"],
+            "Affinity": "Hoarder", "Host": "N", "Energy Color": null, "Soul Arm": null},
+
+ "C15G5632": {"Name": "Elena Lobos", "Date Joined": "7/20/2015", "Date Code": 20150720, "Species": ["Human"],
+            "Affinity": "Thrasher", "Host": "N", "Energy Color": null, "Soul Arm": null},
+
+ "C21A3156": {"Name": "Salechn", "Date Joined": "1/23/2021", "Date Code": 20210123, "Species": ["Carcharian", "Selachiman"], 
+            "Affinity": "Hoarder", "Host": "N", "Energy Color": "Green", "Soul Arm": "Harpoon, Spear/Polearm"},
+
+ "C21A3157": {"Name": "Miicrus", "Date Joined": "1/23/2021", "Date Code": 20210103, "Species": ["Serpenteshri", "Daschiman"],
+            "Affinity": "Regulator", "Host": "Y", "Energy Color": "Purple-Red", "Soul Arm": "Kris Dagger, knife"},
+
+ "C21L4460": {"Name": "Shaktishri Aravind", "Date Joined": "12/20/2021", "Date Code": 20211220, "Species": ["Human"],
+            "Affinity": "Hoarder", "Host": "N", "Energy Color": "Purple-Red", "Soul Arm": "Katar Sword"},
+
+ "C22D5389": {"Name": "Aditya Dhanush", "Date Joined": "4/5/2022", "Date Code": 20220405, "Species": ["Human"],
+            "Affinity": "Thrasher", "Host": "Y", "Energy Color": "Yellow", "Soul Arm": "Bow and Arrows"},
+
+ "C22E3548": {"Name": "Wolf", "Date Joined": "5/19/2022", "Date Code": 20220519, "Species": ["Lupethre", "Daschiman"], 
+            "Affinity": "Nullifier", "Host": "N", "Energy Color": "Orange", "Soul Arm": "Harp"},
+
+ "C22E3549": {"Name": "Mesmera", "Date Joined": "5/19/2022", "Date Code": 20220519, "Species": ["Spiderian", "#Vamparachnid", "Daschiman"],
+            "Affinity": "Granter", "Host": "N", "Energy Color": "Yellow-Green", "Soul Arm": "Yoyos"},
+
+ "C22H0623": {"Name": "Diana Delcour", "Date Joined": "8/3/2022", "Date Code": 20220803, "Species": ["Human"],
+            "Affinity": "Hoarder", "Host": "Y", "Energy Color": "Blue", "Soul Arm": "Microphone with Stand"},
+
+ "C22H0624": {"Name": "Fel'Reik", "Date Joined": "8/3/2022", "Date Code": 20220803, "Species": ["Aviesta", "Daschiman"],
+            "Affinity": "Regulator", "Host": "Y", "Energy Color": "Purple-Red", "Soul Arm": "Throwing Daggers, knife/knives"},
+
+ "C22I1220": {"Name": "Daniel Flores", "Date Joined": "9/14/2022", "Date Code": 20220914, "Species": ["Human"],
+            "Affinity": "Regulator", "Host": "N", "Energy Color": "Red", "Soul Arm": "Baseball and Bat"},
+
+ "C22J0390": {"Name": "Neaja", "Date Joined": "10/2/2022", "Date Code": 20221002, "Species": ["Serpenteshri", "Daschiman"], 
+            "Affinity": "Hoarder", "Host": "N", "Energy Color": "Yellow", "Soul Arm": null},
+
+ "C22J5346": {"Name": "Val'On", "Date Joined": "10/22/2022", "Date Code": 20221022, "Species": ["Luciferian Imp", "Luciferian", "Daschiman"], 
+            "Affinity": "Thrasher", "Host": "N", "Energy Color": "Purple", "Soul Arm": null},
+
+ "C22K2019": {"Name": "Hazime", "Date Joined": "11/14/2022", "Date Code": 20221114, "Species": ["Carcharian", "Selachiman"],
+            "Affinity": "Absorber", "Host": "N", "Energy Color": "Blue-Purple", "Soul Arm": null},
+
+ "C22L0948": {"Name": "Luzee", "Date Joined": "12/4/2022", "Date Code": 20221204, "Species": ["Lupethre", "Daschiman"],
+            "Affinity": "Granter", "Host": "N", "Energy Color": null, "Soul Arm": null},
+
+ "C22L0949": {"Name": "Thomas Kelly", "Date Joined": "12/4/2022", "Date Code": 20221204, "Species": ["Human"],
+            "Affinity": null, "Host": "N", "Energy Color": null, "Soul Arm": null},
+
+ "C22L6003": {"Name": "Zakta", "Date Joined": "12/24/2022", "Date Code": 20221224, "Species": ["Luciferian Imp", "Luciferian", "Daschiman"],
+            "Affinity": "Hoarder", "Host": "N", "Energy Color": null, "Soul Arm": null},
+
+ "C22L6221": {"Name": "Silas Ming", "Date Joined": "12/28/2022", "Date Code": 20221228, "Species": ["Human", "Vulpeserin"],
+            "Affinity": "Granter", "Host": "N", "Energy Color": "Blue-Purple", "Soul Arm": "Staff"},
+
+ "C22L6222": {"Name": "Reagan Ming", "Date Joined": "12/28/2022", "Date Code": 20221228, "Species": ["Human"],
+            "Affinity": null, "Host": "N", "Energy Color": "Cyan", "Soul Arm": null},
+
+ "C23A3079": {"Name": "Narcelos", "Date Joined": "1/19/2023", "Date Code": 20230119, "Species": ["Angel"],
+            "Affinity": "Regulator", "Host": "N", "Energy Color": "Yellow", "Soul Arm": "Fountain Pen"}, 
+
+ "C23A3080": {"Name": "Marfelia Dogan", "Date Joined": "1/19/2023", "Date Code": 20230119, "Species": ["Angel"],
+            "Affinity": "Regulator", "Host": "N", "Energy Color": "Gray", "Soul Arm": null}, 
+
+ "C23A3081": {"Name": "Amir Dogan", "Date Joined": "1/19/2023", "Date Code": 20230119, "Species": ["Human"],
+            "Affinity": null, "Host": "N", "Energy Color": "Yellow-Green", "Soul Arm": null}, 
+
+ "C23A3082": {"Name": "Zahra Dogan", "Date Joined": "1/19/2023", "Date Code": 20230119, "Species": ["Human", "Angel"],
+            "Affinity": "Thrasher", "Host": "N", "Energy Color": "Yellow-Green", "Soul Arm": null}, 
+
+ "C23A3083": {"Name": "Zinnia Ahn", "Date Joined": "1/19/2023", "Date Code": 20230119, "Species": ["Human", "Chiropta"],
+            "Affinity": "Nullifier", "Host": "N", "Energy Color": "Purple-Red", "Soul Arm": null}, 
+
+ "C23B2234": {"Name": "Claire Wu", "Date Joined": "2/18/2023", "Date Code": 20230218, "Species": ["Human"],
+            "Affinity": "Nullifier", "Host": "Y", "Energy Color": "Red", "Soul Arm": "Twin Hook Swords"},
+
+ "C23B2235": {"Name": "Elyzeryn", "Date Joined": "2/18/2023", "Date Code": 20230218, "Species": ["Fire Dracoveri", "Dracoveri", "Daschiman"],
+            "Affinity": "Thrasher", "Host": "Y", "Energy Color": "Cyan", "Soul Arm": "Morningstar Mace"},
+
+ "C23B2236": {"Name": "Jessica A", "Date Joined": "2/18/2023", "Date Code": 20230218, "Species": ["Human"],
+            "Affinity": "Granter", "Host": "Y", "Energy Color": "Blue", "Soul Arm": "Swiss Army Knife: Paintbrush, Mirror, Sewing Needle, Scissors"},
+
+ "C23B2237": {"Name": "Sunei", "Date Joined": "2/18/2023", "Date Code": 20230218, "Species": ["Vulpeserin", "Daschiman"],
+            "Affinity": "Regulator", "Host": "Y", "Energy Color": "Orange", "Soul Arm": "Hand Fan"}}
