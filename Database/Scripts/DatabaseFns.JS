@@ -179,7 +179,7 @@ function displayresults()
                 result.dataset.id = ID;
                 let link = document.createElement("a"); //creates link attrib for each result
                 link.id = "intlink";
-                let filename = "/Database/" + ID + "_" + mode[ID]["Name"].replace(/\s+/g, "_") + ".html"; //matches my convention \s+ --> find multiple space g --> check global
+                let filename = "/DIC/Database/" + ID + "_" + mode[ID]["Name"].replace(/\s+/g, "_") + ".html"; //matches my convention \s+ --> find multiple space g --> check global
                 link.href = filename; //link attatches
                 link.textContent = ID + ": " + mode[ID]["Name"]; //gives you ID/name you can interpret
                 result.appendChild(link);
