@@ -2,14 +2,14 @@
 <html lang="en-US">
     <head>
         <title>www.ourDIC/IDDatabase/DatabaseList.com</title>
-        <link rel="stylesheet" href="Css/DatabaseListCSS.css"> 
+        <link rel="stylesheet" href="/DIC/Database/Css/DatabaseListCSS.css"> 
     </head>
     <body>
         <div id="page">
             <div id="top">
                 <div id="menu">
                     <script>
-                        fetch("/header.html")
+                        fetch("/DIC/header.html")
                         .then(response => response.text())
                         .then(data => {document.getElementById("menu").innerHTML = data;})
                         .catch((error) => console.error("Error loading Header HTML File", error));
@@ -78,6 +78,6 @@
                 </div>
             </div>
         </div>
-        <script src="Scripts/DatabaseListSort.JS"></script>
+        <script src="/DIC/Database/Scripts/DatabaseListSort.JS"></script>
     </body>
 </html>
