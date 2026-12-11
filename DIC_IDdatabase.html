@@ -2,14 +2,14 @@
 <html lang="en-US">
     <head>
         <title>www.ourDIC/IDDatabase.com</title>
-        <link rel="stylesheet" href="/Css/DatabaseMainCSS.css"> 
+        <link rel="stylesheet" href="Css/DatabaseMainCSS.css"> 
     </head>
     <body>
         <div id="page">
             <div id="top">
                 <div id="menu">
                     <script>
-                        fetch("/header.html")
+                        fetch("header.html")
                         .then(response => response.text())
                         .then(data => {document.getElementById("menu").innerHTML = data;});
                     </script>
@@ -26,6 +26,6 @@
                 <br>
             </div>
         </div>
-        <script src="/Database/Scripts/DatabaseFns.JS"></script>
+        <script src="/DIC/Database/Scripts/DatabaseFns.JS"></script>
     </body>
 </html>
