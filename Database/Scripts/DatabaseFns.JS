@@ -1,26 +1,26 @@
 //import all of the JSON first
 let DIC_IDS = {};
-fetch("/Database/Data/Data_Indiv.JSON")
+fetch("/DIC/Database/Data/Data_Indiv.JSON")
   .then((response) => response.json())
   .then((data) => {DIC_IDS = data; 
     checkDataLoaded();})
   .catch((error) => console.error("Error loading Indiv JSON", error)); //print() --> console use F12 to see work
 
 let Group_IDS = {};
-fetch("/Database/Data/Data_Group.JSON")
+fetch("/DIC/Database/Data/Data_Group.JSON")
   .then((response) => response.json())
   .then((data) => {Group_IDS = data;
     checkDataLoaded();})
   .catch((error) => console.error("Error loading Group JSON", error))
 
 let Bounty_IDS = {};
-fetch("/Database/Data/Data_Bounty.JSON")
+fetch("/DIC/Database/Data/Data_Bounty.JSON")
   .then((response) => response.json())
   .then((data) => {Bounty_IDS = data; 
     checkDataLoaded();})
   .catch((error) => console.error("Error loading Bounty JSON", error))
 
-fetch("/Database/Database_Mode_Button.html")
+fetch("/DIC/Database/Database_Mode_Button.html")
     .then(response => response.text())
     .then(data => {document.getElementById("dic-id-mode").innerHTML = data;
         checkDataLoaded();})
@@ -237,13 +237,13 @@ function modeswitch()
     let search = document.getElementById("mode").value;
     let html = "";
     if (search === "Individual") 
-        {html = "/Database/Database_Side_Search.html";
+        {html = "/DIC/Database/Database_Side_Search.html";
         mode = DIC_IDS} 
     else if (search === "Groups") 
-        {html = "/Database/Database_Side_Search2.html";
+        {html = "/DIC/Database/Database_Side_Search2.html";
         mode = Group_IDS} 
     else if (search === "Bounties") 
-        {html = "/Database/Database_Side_Search3.html";
+        {html = "/DIC/Database/Database_Side_Search3.html";
         mode = Bounty_IDS}
 
     document.getElementById("results").innerHTML = "";
