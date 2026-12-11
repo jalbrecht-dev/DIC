@@ -1,4 +1,4 @@
-@import "/CSS/DICSS.css";
+@import "/DIC/Css/DICSS.css";
         
 #wrap {display:grid; grid-template-columns: repeat(2, minmax(600px, 1fr));
         padding: 50px 0px 20px 0px;
