@@ -1,4 +1,4 @@
-@import "/CSS/DICSS.css";
+@import "/DIC/Css/DICSS.css";
         
 #wrap {display:grid; grid-template-columns: repeat(2, minmax(600px, 1fr));
         #listcolumns {grid-column: 1 / -1;}
