@@ -185,7 +185,7 @@ function displayresults()
                 result.appendChild(link);
                 ul.appendChild(result);}
                 resultsDiv.appendChild(ul);
-            fetch("/Database/Database_Result_Sort.html")
+            fetch("/DIC/Database/Database_Result_Sort.html")
                 .then(response => response.text())
                 .then(data => {document.getElementById("dic-result-sort").innerHTML = data;
                     document.getElementById("sortfn").addEventListener("submit", function(event) {event.preventDefault(); sort();});
