@@ -1,19 +1,19 @@
 let DIC_IDS = {};
-fetch("/Database/Data/Data_Indiv.JSON")
+fetch("/DIC/Database/Data/Data_Indiv.JSON")
   .then((response) => response.json())
   .then((data) => {DIC_IDS = data; 
     checkDataLoaded();})
   .catch((error) => console.error("Error loading Indiv JSON", error)); //print() --> console use F12 to see work
 
 let Group_IDS = {};
-fetch("/Database/Data/Data_Group.JSON")
+fetch("/DIC/Database/Data/Data_Group.JSON")
   .then((response) => response.json())
   .then((data) => {Group_IDS = data;
     checkDataLoaded();})
   .catch((error) => console.error("Error loading Group JSON", error))
 
 let Bounty_IDS = {};
-fetch("/Database/Data/Data_Bounty.JSON")
+fetch("/DIC/Database/Data/Data_Bounty.JSON")
   .then((response) => response.json())
   .then((data) => {Bounty_IDS = data; 
     checkDataLoaded();})
